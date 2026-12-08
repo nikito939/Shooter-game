@@ -1,18 +1,67 @@
-# Shooter-game
+Shooter-game Development Checklist
 
-A shooter game currently in early development by **nikito939**[cite: 1].
+A step-by-step roadmap to build out your shooter game from basic movement to a finished release.
 
-## Current Status
-- Player movement is implemented and working[cite: 1].
-- Core shooter mechanics and gameplay systems are actively being built.
+1. Player & Core Mechanics
 
-## Planned Features
-- [ ] Shooting mechanics & projectile/hit detection
-- [ ] Enemies / AI & wave or level progression
-- [ ] Health, score, and UI/HUD
-- [ ] Sound effects & polish
+[x] Basic player movement (WASD)
 
-## Getting Started
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/nikito939/Shooter-game.git](https://github.com/nikito939/Shooter-game.git)
+[ ] Smooth acceleration, deceleration, or dash mechanic
+
+[ ] Aiming system (mouse cursor tracking or directional aiming)
+
+[ ] Shooting mechanics (spawning projectiles / raycasting)
+
+[ ] Fire rate cooldown & reload / ammo system
+
+[ ] Screen boundaries or arena wall collisions
+
+2. Enemies & Combat
+
+[ ] Basic enemy entity spawning
+
+[ ] Enemy AI movement (chasing player, patrolling, or ranged positioning)
+
+[ ] Collision detection (bullets hitting enemies, enemies hitting player)
+
+[ ] Player & enemy health systems
+
+[ ] Invulnerability frames (i-frames) or knockback on hit
+
+[ ] Enemy death effects & drop items (health packs, ammo, power-ups)
+
+3. Game Loop & Progression
+
+[ ] Wave system or level progression
+
+[ ] Increasing difficulty over time
+
+[ ] Score / kill counter
+
+[ ] Game Over state & instant restart button
+
+[ ] Main Menu & Pause screen
+
+4. Visuals, Audio & "Game Feel" (Juice)
+
+[ ] Player, enemy, and projectile sprites/models
+
+[ ] Muzzle flash, hit sparks, and explosion particles
+
+[ ] Screen shake on shooting or taking damage
+
+[ ] HUD (Health bar, ammo counter, current wave, score)
+
+[ ] Sound effects (gunshots, hits, enemy defeat, player hurt)
+
+[ ] Background music
+
+5. GitHub & Project Polish
+
+[ ] Organize code into clean modules/files
+
+[ ] Add gameplay screenshots or a GIF to README.md
+
+[ ] Write clear installation and control instructions
+
+[ ] Tag a v1.0 release on GitHub
