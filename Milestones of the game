@@ -1,0 +1,52 @@
+# Iron Meridian
+
+A fast-paced first-person shooter built in **Godot 4.x**, focused on responsive movement, layered AAA camera feel, and tactical mobility.
+
+> **Current Build:** Milestone 03 — AAA FPS Camera, Movement Feel & Immersion Polish
+
+---
+
+## Download & Play (One-Click Builds)
+
+You do **not** need the Godot editor installed to play. Download the latest standalone build for your OS from the [**Releases**](https://github.com/nikito939/Shooter-game/releases) page:
+
+* **Windows:** Download the Windows archive, extract it, and double-click `Iron Meridian.exe`.
+* **Linux:** Download the Linux archive, extract it, mark `Iron Meridian.x86_64` as executable (`chmod +x "Iron Meridian.x86_64"`), and run it.
+
+---
+
+## Core Features (Milestones 01 – 03)
+
+### Movement & Mobility
+* **Full FPS Locomotion:** Walk, Sprint, Tactical Sprint, Crouch, Slide, Jump, Prone, Mantle, and Vault.
+* **Momentum & Direction Control:** Smooth acceleration/deceleration curves with responsive counter-strafing and air control.
+* **Terrain & Slope Handling:** Tuned `CharacterBody3D` floor snapping, stair stepping, and anti-jitter grounding detection.
+
+### Layered Camera & Immersion System
+* **Modular Camera Hierarchy:** Separated `CameraRoot`, `CameraPitch`, `CameraEffects`, and `WeaponRoot` nodes so camera impulses, recoil, and motion effects stack cleanly without fighting each other.
+* **Head Bob 2.0 & Procedural Sway:** Velocity- and stance-aware head bob, mouse/strafe camera sway, directional movement tilt, and smooth dynamic FOV transitions.
+* **Impact & Impulse Framework:** Velocity-based Soft/Medium/Hard landing compression, reusable camera shake and decay impulses, directional damage hooks, and wall-clipping prevention.
+* **Motion Sickness & Camera Settings:** Configurable sliders for FOV, mouse sensitivity, Invert Y, head bob intensity, camera shake, movement sway, tilt, and motion blur.
+
+### Audio, Animation & Debug Hooks
+* **Velocity-Synced Footsteps:** Step timing tied directly to movement speed and stance (Walk, Sprint, Tactical Sprint, Crouch) with surface type detection (`CONCRETE`, etc.).
+* **State & Event Signals:** Clean state transitions and movement signals ready for character animations and audio triggers.
+* **In-Game Debug Overlay (`F3`):** Real-time telemetry (FPS, frame time, horizontal/vertical velocity, grounded state, FOV, slope angle, surface type) plus visual raycast debugging.
+
+---
+
+## Roadmap
+
+* [x] **Milestone 01:** Project architecture, main menu, and core game loop
+* [x] **Milestone 02:** Core FPS locomotion, stances, mantle/vault, and surface detection
+* [x] **Milestone 03:** Layered AAA camera feel, impulses, footsteps, settings, and test course
+* [ ] **Milestone 04:** Weapon systems, recoil, reloading, and combat mechanics
+
+---
+
+## Running from Source (Developers)
+
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/nikito939/Shooter-game.git](https://github.com/nikito939/Shooter-game.git)
+
